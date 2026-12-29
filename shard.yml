@@ -1,0 +1,10 @@
+name: ara6089
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Neighborhood Festivals & Traditions Guide — Guide to carnival blocks, processions and local traditions (ARA 6089, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6089:
+    main: src/main.cr
